@@ -11,9 +11,14 @@
     X(joySetCapture) X(mciSendCommandA) X(mciSendStringA) X(sndPlaySoundA) \
     X(timeBeginPeriod) X(timeEndPeriod) X(timeGetDevCaps) \
     X(timeGetSystemTime) X(timeGetTime) X(timeKillEvent) \
-    X(timeSetEvent) X(waveOutClose) X(waveOutGetNumDevs) \
-    X(waveOutGetPosition) X(waveOutOpen) X(waveOutPause) \
+    X(timeSetEvent) X(waveOutBreakLoop) X(waveOutClose) \
+    X(waveOutGetDevCapsA) X(waveOutGetDevCapsW) \
+    X(waveOutGetErrorTextA) X(waveOutGetErrorTextW) X(waveOutGetID) \
+    X(waveOutGetNumDevs) X(waveOutGetPitch) X(waveOutGetPlaybackRate) \
+    X(waveOutGetPosition) X(waveOutGetVolume) X(waveOutMessage) \
+    X(waveOutOpen) X(waveOutPause) \
     X(waveOutPrepareHeader) X(waveOutReset) X(waveOutRestart) \
+    X(waveOutSetPitch) X(waveOutSetPlaybackRate) \
     X(waveOutSetVolume) X(waveOutUnprepareHeader) X(waveOutWrite)
 
 #define DECLARE_SLOT(name) void *real_##name;

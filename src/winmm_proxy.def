@@ -30,3 +30,15 @@ EXPORTS
     waveOutSetVolume=proxy_waveOutSetVolume
     waveOutUnprepareHeader=proxy_waveOutUnprepareHeader
     waveOutWrite=proxy_waveOutWrite
+    waveOutBreakLoop=proxy_waveOutBreakLoop
+    waveOutGetDevCapsA=proxy_waveOutGetDevCapsA
+    waveOutGetDevCapsW=proxy_waveOutGetDevCapsW
+    waveOutGetErrorTextA=proxy_waveOutGetErrorTextA
+    waveOutGetErrorTextW=proxy_waveOutGetErrorTextW
+    waveOutGetID=proxy_waveOutGetID
+    waveOutGetPitch=proxy_waveOutGetPitch
+    waveOutGetPlaybackRate=proxy_waveOutGetPlaybackRate
+    waveOutGetVolume=proxy_waveOutGetVolume
+    waveOutMessage=proxy_waveOutMessage
+    waveOutSetPitch=proxy_waveOutSetPitch
+    waveOutSetPlaybackRate=proxy_waveOutSetPlaybackRate
